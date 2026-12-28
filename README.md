@@ -1,1 +1,1 @@
-<img src="https://file.garden/aj5pVkMFVCIUw6rB/IMG_2303.gif" width="48" />
+<img src="https://file.garden/aj5pVkMFVCIUw6rB/IMG_2303.gif" height="468x295" />
